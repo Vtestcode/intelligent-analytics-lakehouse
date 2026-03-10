@@ -1,0 +1,716 @@
+[0m23:41:17.572676 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cf9f0790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cf9f1890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cf9f28d0>]}
+
+
+============================== 23:41:17.628114 | 62c3a12b-9931-4ab9-a3a5-e17be5a2a634 ==============================
+[0m23:41:17.628114 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:41:17.633370 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'introspect': 'True', 'write_json': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'profiles_dir': '.', 'use_colors': 'True', 'version_check': 'True', 'quiet': 'False', 'use_experimental_parser': 'False', 'debug': 'False', 'static_parser': 'True', 'log_format': 'default', 'fail_fast': 'False', 'log_cache_events': 'False', 'log_path': '/usr/app/logs', 'printer_width': '80', 'target_path': 'None', 'no_print': 'None', 'empty': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False'}
+[0m23:41:18.475742 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329ce971ed0>]}
+[0m23:41:18.699117 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329d28e8650>]}
+[0m23:41:18.707654 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m23:41:19.284066 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m23:41:19.298588 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m23:41:19.301801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cf8b8710>]}
+[0m23:41:23.095953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cf9c2750>]}
+[0m23:41:23.292347 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:41:23.324379 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:41:23.528978 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329af7cf8d0>]}
+[0m23:41:23.532610 [info ] [MainThread]: Found 6 models, 3 data tests, 462 macros
+[0m23:41:23.537211 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cc1d5e10>]}
+[0m23:41:23.549257 [info ] [MainThread]: 
+[0m23:41:23.552784 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:41:23.555957 [info ] [MainThread]: 
+[0m23:41:23.560436 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m23:41:23.578469 [debug] [ThreadPool]: Acquiring new postgres connection 'list_serving'
+[0m23:41:23.982965 [debug] [ThreadPool]: Using postgres connection "list_serving"
+[0m23:41:23.986054 [debug] [ThreadPool]: On list_serving: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "connection_name": "list_serving"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m23:41:23.990329 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:41:24.202774 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.213 seconds
+[0m23:41:24.209774 [debug] [ThreadPool]: On list_serving: Close
+[0m23:41:24.217182 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_serving, now list_serving_public)
+[0m23:41:24.236883 [debug] [ThreadPool]: Using postgres connection "list_serving_public"
+[0m23:41:24.239418 [debug] [ThreadPool]: On list_serving_public: BEGIN
+[0m23:41:24.242195 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m23:41:24.274952 [debug] [ThreadPool]: SQL status: BEGIN in 0.033 seconds
+[0m23:41:24.277946 [debug] [ThreadPool]: Using postgres connection "list_serving_public"
+[0m23:41:24.280441 [debug] [ThreadPool]: On list_serving_public: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "connection_name": "list_serving_public"} */
+select
+      'serving' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'serving' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'serving' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m23:41:24.347909 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.064 seconds
+[0m23:41:24.352801 [debug] [ThreadPool]: On list_serving_public: ROLLBACK
+[0m23:41:24.355574 [debug] [ThreadPool]: On list_serving_public: Close
+[0m23:41:24.370486 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:24.372928 [debug] [MainThread]: On master: BEGIN
+[0m23:41:24.376097 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:41:24.403342 [debug] [MainThread]: SQL status: BEGIN in 0.027 seconds
+[0m23:41:24.405228 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:24.407341 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m23:41:24.439656 [debug] [MainThread]: SQL status: SELECT 0 in 0.029 seconds
+[0m23:41:24.442911 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329af7f9ad0>]}
+[0m23:41:24.445290 [debug] [MainThread]: On master: ROLLBACK
+[0m23:41:24.447588 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:24.449634 [debug] [MainThread]: On master: BEGIN
+[0m23:41:24.452919 [debug] [MainThread]: SQL status: BEGIN in 0.001 seconds
+[0m23:41:24.455441 [debug] [MainThread]: On master: COMMIT
+[0m23:41:24.457673 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:24.460032 [debug] [MainThread]: On master: COMMIT
+[0m23:41:24.463546 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m23:41:24.466030 [debug] [MainThread]: On master: Close
+[0m23:41:24.495393 [debug] [Thread-1 (]: Began running node model.ai_ops_lakehouse.stg_ai_ops_daily
+[0m23:41:24.496748 [debug] [Thread-2 (]: Began running node model.ai_ops_lakehouse.stg_customer_360
+[0m23:41:24.498257 [debug] [Thread-3 (]: Began running node model.ai_ops_lakehouse.stg_model_performance
+[0m23:41:24.501485 [info ] [Thread-1 (]: 1 of 6 START sql view model public.stg_ai_ops_daily ............................ [RUN]
+[0m23:41:24.506529 [info ] [Thread-2 (]: 2 of 6 START sql view model public.stg_customer_360 ............................ [RUN]
+[0m23:41:24.509178 [info ] [Thread-3 (]: 3 of 6 START sql view model public.stg_model_performance ....................... [RUN]
+[0m23:41:24.513570 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_serving_public, now model.ai_ops_lakehouse.stg_ai_ops_daily)
+[0m23:41:24.517519 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.ai_ops_lakehouse.stg_customer_360'
+[0m23:41:24.520352 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.ai_ops_lakehouse.stg_model_performance'
+[0m23:41:24.522973 [debug] [Thread-1 (]: Began compiling node model.ai_ops_lakehouse.stg_ai_ops_daily
+[0m23:41:24.527970 [debug] [Thread-2 (]: Began compiling node model.ai_ops_lakehouse.stg_customer_360
+[0m23:41:24.530235 [debug] [Thread-3 (]: Began compiling node model.ai_ops_lakehouse.stg_model_performance
+[0m23:41:24.557359 [debug] [Thread-1 (]: Writing injected SQL for node "model.ai_ops_lakehouse.stg_ai_ops_daily"
+[0m23:41:24.564662 [debug] [Thread-2 (]: Writing injected SQL for node "model.ai_ops_lakehouse.stg_customer_360"
+[0m23:41:24.574444 [debug] [Thread-3 (]: Writing injected SQL for node "model.ai_ops_lakehouse.stg_model_performance"
+[0m23:41:24.662604 [debug] [Thread-2 (]: Began executing node model.ai_ops_lakehouse.stg_customer_360
+[0m23:41:24.675513 [debug] [Thread-3 (]: Began executing node model.ai_ops_lakehouse.stg_model_performance
+[0m23:41:24.738749 [debug] [Thread-1 (]: Began executing node model.ai_ops_lakehouse.stg_ai_ops_daily
+[0m23:41:24.890433 [debug] [Thread-2 (]: Writing runtime sql for node "model.ai_ops_lakehouse.stg_customer_360"
+[0m23:41:24.892943 [debug] [Thread-1 (]: Writing runtime sql for node "model.ai_ops_lakehouse.stg_ai_ops_daily"
+[0m23:41:24.895840 [debug] [Thread-3 (]: Writing runtime sql for node "model.ai_ops_lakehouse.stg_model_performance"
+[0m23:41:24.946384 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.stg_ai_ops_daily"
+[0m23:41:24.949821 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.stg_ai_ops_daily: BEGIN
+[0m23:41:24.951109 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.stg_model_performance"
+[0m23:41:24.953674 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:41:24.955451 [debug] [Thread-2 (]: Using postgres connection "model.ai_ops_lakehouse.stg_customer_360"
+[0m23:41:24.957033 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.stg_model_performance: BEGIN
+[0m23:41:24.963224 [debug] [Thread-2 (]: On model.ai_ops_lakehouse.stg_customer_360: BEGIN
+[0m23:41:24.968057 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m23:41:24.973104 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m23:41:25.050389 [debug] [Thread-2 (]: SQL status: BEGIN in 0.077 seconds
+[0m23:41:25.051703 [debug] [Thread-1 (]: SQL status: BEGIN in 0.098 seconds
+[0m23:41:25.054382 [debug] [Thread-3 (]: SQL status: BEGIN in 0.086 seconds
+[0m23:41:25.055344 [debug] [Thread-2 (]: Using postgres connection "model.ai_ops_lakehouse.stg_customer_360"
+[0m23:41:25.058577 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.stg_ai_ops_daily"
+[0m23:41:25.061583 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.stg_model_performance"
+[0m23:41:25.064450 [debug] [Thread-2 (]: On model.ai_ops_lakehouse.stg_customer_360: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_customer_360"} */
+
+  create view "serving"."public"."stg_customer_360__dbt_tmp"
+    
+    
+  as (
+    select customer_id, customer_name, segment, total_orders, total_revenue, total_tickets from public.mart_customer_360
+  );
+[0m23:41:25.067401 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.stg_ai_ops_daily: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_ai_ops_daily"} */
+
+  create view "serving"."public"."stg_ai_ops_daily__dbt_tmp"
+    
+    
+  as (
+    select metric_date, total_events, error_events, avg_latency_ms, total_tokens_in, total_tokens_out from public.mart_ai_ops_daily
+  );
+[0m23:41:25.070279 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.stg_model_performance: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_model_performance"} */
+
+  create view "serving"."public"."stg_model_performance__dbt_tmp"
+    
+    
+  as (
+    select model_name, total_calls, avg_latency_ms, error_rate_pct from public.mart_model_performance
+  );
+[0m23:41:25.151917 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.067 seconds
+[0m23:41:25.153093 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.080 seconds
+[0m23:41:25.154214 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.068 seconds
+[0m23:41:25.175931 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.stg_ai_ops_daily"
+[0m23:41:25.182642 [debug] [Thread-2 (]: Using postgres connection "model.ai_ops_lakehouse.stg_customer_360"
+[0m23:41:25.195697 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.stg_model_performance"
+[0m23:41:25.198172 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.stg_ai_ops_daily: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_ai_ops_daily"} */
+alter table "serving"."public"."stg_ai_ops_daily__dbt_tmp" rename to "stg_ai_ops_daily"
+[0m23:41:25.201577 [debug] [Thread-2 (]: On model.ai_ops_lakehouse.stg_customer_360: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_customer_360"} */
+alter table "serving"."public"."stg_customer_360__dbt_tmp" rename to "stg_customer_360"
+[0m23:41:25.204310 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.stg_model_performance: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_model_performance"} */
+alter table "serving"."public"."stg_model_performance__dbt_tmp" rename to "stg_model_performance"
+[0m23:41:25.213201 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.004 seconds
+[0m23:41:25.214352 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.007 seconds
+[0m23:41:25.216720 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m23:41:25.267533 [debug] [Thread-2 (]: On model.ai_ops_lakehouse.stg_customer_360: COMMIT
+[0m23:41:25.269368 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.stg_ai_ops_daily: COMMIT
+[0m23:41:25.273536 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.stg_model_performance: COMMIT
+[0m23:41:25.276567 [debug] [Thread-2 (]: Using postgres connection "model.ai_ops_lakehouse.stg_customer_360"
+[0m23:41:25.279540 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.stg_ai_ops_daily"
+[0m23:41:25.282639 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.stg_model_performance"
+[0m23:41:25.285685 [debug] [Thread-2 (]: On model.ai_ops_lakehouse.stg_customer_360: COMMIT
+[0m23:41:25.288606 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.stg_ai_ops_daily: COMMIT
+[0m23:41:25.291799 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.stg_model_performance: COMMIT
+[0m23:41:25.308965 [debug] [Thread-2 (]: SQL status: COMMIT in 0.014 seconds
+[0m23:41:25.317512 [debug] [Thread-3 (]: SQL status: COMMIT in 0.015 seconds
+[0m23:41:25.318547 [debug] [Thread-1 (]: SQL status: COMMIT in 0.021 seconds
+[0m23:41:25.325512 [debug] [Thread-2 (]: Applying DROP to: "serving"."public"."stg_customer_360__dbt_backup"
+[0m23:41:25.332221 [debug] [Thread-3 (]: Applying DROP to: "serving"."public"."stg_model_performance__dbt_backup"
+[0m23:41:25.339348 [debug] [Thread-1 (]: Applying DROP to: "serving"."public"."stg_ai_ops_daily__dbt_backup"
+[0m23:41:25.354842 [debug] [Thread-2 (]: Using postgres connection "model.ai_ops_lakehouse.stg_customer_360"
+[0m23:41:25.359294 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.stg_model_performance"
+[0m23:41:25.362877 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.stg_ai_ops_daily"
+[0m23:41:25.365186 [debug] [Thread-2 (]: On model.ai_ops_lakehouse.stg_customer_360: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_customer_360"} */
+drop view if exists "serving"."public"."stg_customer_360__dbt_backup" cascade
+[0m23:41:25.367843 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.stg_model_performance: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_model_performance"} */
+drop view if exists "serving"."public"."stg_model_performance__dbt_backup" cascade
+[0m23:41:25.370589 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.stg_ai_ops_daily: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.stg_ai_ops_daily"} */
+drop view if exists "serving"."public"."stg_ai_ops_daily__dbt_backup" cascade
+[0m23:41:25.378758 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.003 seconds
+[0m23:41:25.379647 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:41:25.380636 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.007 seconds
+[0m23:41:25.393671 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.stg_model_performance: Close
+[0m23:41:25.397406 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.stg_ai_ops_daily: Close
+[0m23:41:25.401805 [debug] [Thread-2 (]: On model.ai_ops_lakehouse.stg_customer_360: Close
+[0m23:41:25.412501 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329af7ceb50>]}
+[0m23:41:25.413240 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cd996fd0>]}
+[0m23:41:25.415106 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329aeb68f50>]}
+[0m23:41:25.423159 [info ] [Thread-3 (]: 3 of 6 OK created sql view model public.stg_model_performance .................. [[32mCREATE VIEW[0m in 0.89s]
+[0m23:41:25.429008 [info ] [Thread-1 (]: 1 of 6 OK created sql view model public.stg_ai_ops_daily ....................... [[32mCREATE VIEW[0m in 0.90s]
+[0m23:41:25.433150 [info ] [Thread-2 (]: 2 of 6 OK created sql view model public.stg_customer_360 ....................... [[32mCREATE VIEW[0m in 0.90s]
+[0m23:41:25.437756 [debug] [Thread-3 (]: Finished running node model.ai_ops_lakehouse.stg_model_performance
+[0m23:41:25.441101 [debug] [Thread-1 (]: Finished running node model.ai_ops_lakehouse.stg_ai_ops_daily
+[0m23:41:25.444430 [debug] [Thread-2 (]: Finished running node model.ai_ops_lakehouse.stg_customer_360
+[0m23:41:25.451196 [debug] [Thread-4 (]: Began running node model.ai_ops_lakehouse.fct_model_performance_ranked
+[0m23:41:25.453754 [debug] [Thread-3 (]: Began running node model.ai_ops_lakehouse.fct_ai_ops_health
+[0m23:41:25.457072 [debug] [Thread-1 (]: Began running node model.ai_ops_lakehouse.fct_customer_value
+[0m23:41:25.459589 [info ] [Thread-4 (]: 4 of 6 START sql table model public.fct_model_performance_ranked ............... [RUN]
+[0m23:41:25.469460 [info ] [Thread-3 (]: 5 of 6 START sql table model public.fct_ai_ops_health .......................... [RUN]
+[0m23:41:25.474894 [info ] [Thread-1 (]: 6 of 6 START sql table model public.fct_customer_value ......................... [RUN]
+[0m23:41:25.480479 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.ai_ops_lakehouse.fct_model_performance_ranked'
+[0m23:41:25.485551 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.ai_ops_lakehouse.stg_model_performance, now model.ai_ops_lakehouse.fct_ai_ops_health)
+[0m23:41:25.489234 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ai_ops_lakehouse.stg_ai_ops_daily, now model.ai_ops_lakehouse.fct_customer_value)
+[0m23:41:25.492844 [debug] [Thread-4 (]: Began compiling node model.ai_ops_lakehouse.fct_model_performance_ranked
+[0m23:41:25.496388 [debug] [Thread-3 (]: Began compiling node model.ai_ops_lakehouse.fct_ai_ops_health
+[0m23:41:25.499553 [debug] [Thread-1 (]: Began compiling node model.ai_ops_lakehouse.fct_customer_value
+[0m23:41:25.510676 [debug] [Thread-4 (]: Writing injected SQL for node "model.ai_ops_lakehouse.fct_model_performance_ranked"
+[0m23:41:25.518591 [debug] [Thread-3 (]: Writing injected SQL for node "model.ai_ops_lakehouse.fct_ai_ops_health"
+[0m23:41:25.524747 [debug] [Thread-1 (]: Writing injected SQL for node "model.ai_ops_lakehouse.fct_customer_value"
+[0m23:41:25.545698 [debug] [Thread-3 (]: Began executing node model.ai_ops_lakehouse.fct_ai_ops_health
+[0m23:41:25.556489 [debug] [Thread-4 (]: Began executing node model.ai_ops_lakehouse.fct_model_performance_ranked
+[0m23:41:25.575241 [debug] [Thread-1 (]: Began executing node model.ai_ops_lakehouse.fct_customer_value
+[0m23:41:25.620182 [debug] [Thread-3 (]: Writing runtime sql for node "model.ai_ops_lakehouse.fct_ai_ops_health"
+[0m23:41:25.621355 [debug] [Thread-4 (]: Writing runtime sql for node "model.ai_ops_lakehouse.fct_model_performance_ranked"
+[0m23:41:26.239839 [debug] [Thread-1 (]: Writing runtime sql for node "model.ai_ops_lakehouse.fct_customer_value"
+[0m23:41:26.270568 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.fct_ai_ops_health"
+[0m23:41:26.273217 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.fct_ai_ops_health: BEGIN
+[0m23:41:26.274307 [debug] [Thread-4 (]: Using postgres connection "model.ai_ops_lakehouse.fct_model_performance_ranked"
+[0m23:41:26.276572 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m23:41:26.279174 [debug] [Thread-4 (]: On model.ai_ops_lakehouse.fct_model_performance_ranked: BEGIN
+[0m23:41:26.280919 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.fct_customer_value"
+[0m23:41:26.284782 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m23:41:26.287046 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.fct_customer_value: BEGIN
+[0m23:41:26.293723 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:41:26.316459 [debug] [Thread-4 (]: SQL status: BEGIN in 0.030 seconds
+[0m23:41:26.319229 [debug] [Thread-1 (]: SQL status: BEGIN in 0.025 seconds
+[0m23:41:26.320531 [debug] [Thread-3 (]: SQL status: BEGIN in 0.044 seconds
+[0m23:41:26.321632 [debug] [Thread-4 (]: Using postgres connection "model.ai_ops_lakehouse.fct_model_performance_ranked"
+[0m23:41:26.325324 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.fct_customer_value"
+[0m23:41:26.328611 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.fct_ai_ops_health"
+[0m23:41:26.331116 [debug] [Thread-4 (]: On model.ai_ops_lakehouse.fct_model_performance_ranked: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_model_performance_ranked"} */
+
+  
+    
+
+  create  table "serving"."public"."fct_model_performance_ranked__dbt_tmp"
+  
+  
+    as
+  
+  (
+    select model_name, total_calls, avg_latency_ms, error_rate_pct, dense_rank() over (order by total_calls desc) as usage_rank
+from "serving"."public"."stg_model_performance"
+  );
+  
+[0m23:41:26.333750 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.fct_customer_value: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_customer_value"} */
+
+  
+    
+
+  create  table "serving"."public"."fct_customer_value__dbt_tmp"
+  
+  
+    as
+  
+  (
+    select customer_id, customer_name, segment, total_orders, total_revenue, total_tickets,
+case when total_revenue >= 500 then 'high_value' when total_revenue >= 100 then 'mid_value' else 'low_value' end as customer_value_band
+from "serving"."public"."stg_customer_360"
+  );
+  
+[0m23:41:26.336240 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.fct_ai_ops_health: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_ai_ops_health"} */
+
+  
+    
+
+  create  table "serving"."public"."fct_ai_ops_health__dbt_tmp"
+  
+  
+    as
+  
+  (
+    select metric_date, total_events, error_events, round((error_events::numeric / nullif(total_events, 0)) * 100, 2) as error_rate_pct, avg_latency_ms, total_tokens_in, total_tokens_out
+from "serving"."public"."stg_ai_ops_daily"
+  );
+  
+[0m23:41:26.363676 [debug] [Thread-4 (]: SQL status: SELECT 0 in 0.025 seconds
+[0m23:41:26.378629 [debug] [Thread-4 (]: Using postgres connection "model.ai_ops_lakehouse.fct_model_performance_ranked"
+[0m23:41:26.380736 [debug] [Thread-4 (]: On model.ai_ops_lakehouse.fct_model_performance_ranked: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_model_performance_ranked"} */
+alter table "serving"."public"."fct_model_performance_ranked__dbt_tmp" rename to "fct_model_performance_ranked"
+[0m23:41:26.384307 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:41:26.389819 [debug] [Thread-4 (]: On model.ai_ops_lakehouse.fct_model_performance_ranked: COMMIT
+[0m23:41:26.390873 [debug] [Thread-1 (]: SQL status: SELECT 0 in 0.050 seconds
+[0m23:41:26.391946 [debug] [Thread-3 (]: SQL status: SELECT 0 in 0.049 seconds
+[0m23:41:26.394212 [debug] [Thread-4 (]: Using postgres connection "model.ai_ops_lakehouse.fct_model_performance_ranked"
+[0m23:41:26.402670 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.fct_customer_value"
+[0m23:41:26.411087 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.fct_ai_ops_health"
+[0m23:41:26.413335 [debug] [Thread-4 (]: On model.ai_ops_lakehouse.fct_model_performance_ranked: COMMIT
+[0m23:41:26.415904 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.fct_customer_value: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_customer_value"} */
+alter table "serving"."public"."fct_customer_value__dbt_tmp" rename to "fct_customer_value"
+[0m23:41:26.418190 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.fct_ai_ops_health: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_ai_ops_health"} */
+alter table "serving"."public"."fct_ai_ops_health__dbt_tmp" rename to "fct_ai_ops_health"
+[0m23:41:26.423296 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:41:26.425459 [debug] [Thread-4 (]: SQL status: COMMIT in 0.005 seconds
+[0m23:41:26.426532 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m23:41:26.429748 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.fct_customer_value: COMMIT
+[0m23:41:26.435777 [debug] [Thread-4 (]: Applying DROP to: "serving"."public"."fct_model_performance_ranked__dbt_backup"
+[0m23:41:26.440023 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.fct_ai_ops_health: COMMIT
+[0m23:41:26.442666 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.fct_customer_value"
+[0m23:41:26.452591 [debug] [Thread-4 (]: Using postgres connection "model.ai_ops_lakehouse.fct_model_performance_ranked"
+[0m23:41:26.454699 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.fct_ai_ops_health"
+[0m23:41:26.457377 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.fct_customer_value: COMMIT
+[0m23:41:26.459964 [debug] [Thread-4 (]: On model.ai_ops_lakehouse.fct_model_performance_ranked: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_model_performance_ranked"} */
+drop table if exists "serving"."public"."fct_model_performance_ranked__dbt_backup" cascade
+[0m23:41:26.462554 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.fct_ai_ops_health: COMMIT
+[0m23:41:26.467567 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m23:41:26.468620 [debug] [Thread-1 (]: SQL status: COMMIT in 0.004 seconds
+[0m23:41:26.473321 [debug] [Thread-4 (]: On model.ai_ops_lakehouse.fct_model_performance_ranked: Close
+[0m23:41:26.474313 [debug] [Thread-3 (]: SQL status: COMMIT in 0.005 seconds
+[0m23:41:26.481904 [debug] [Thread-1 (]: Applying DROP to: "serving"."public"."fct_customer_value__dbt_backup"
+[0m23:41:26.485146 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329ac2ee610>]}
+[0m23:41:26.491792 [debug] [Thread-3 (]: Applying DROP to: "serving"."public"."fct_ai_ops_health__dbt_backup"
+[0m23:41:26.495578 [debug] [Thread-1 (]: Using postgres connection "model.ai_ops_lakehouse.fct_customer_value"
+[0m23:41:26.500080 [info ] [Thread-4 (]: 4 of 6 OK created sql table model public.fct_model_performance_ranked .......... [[32mSELECT 0[0m in 1.00s]
+[0m23:41:26.504370 [debug] [Thread-3 (]: Using postgres connection "model.ai_ops_lakehouse.fct_ai_ops_health"
+[0m23:41:26.507371 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.fct_customer_value: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_customer_value"} */
+drop table if exists "serving"."public"."fct_customer_value__dbt_backup" cascade
+[0m23:41:26.510637 [debug] [Thread-4 (]: Finished running node model.ai_ops_lakehouse.fct_model_performance_ranked
+[0m23:41:26.513511 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.fct_ai_ops_health: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "model.ai_ops_lakehouse.fct_ai_ops_health"} */
+drop table if exists "serving"."public"."fct_ai_ops_health__dbt_backup" cascade
+[0m23:41:26.517256 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m23:41:26.521487 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m23:41:26.525150 [debug] [Thread-1 (]: On model.ai_ops_lakehouse.fct_customer_value: Close
+[0m23:41:26.529414 [debug] [Thread-3 (]: On model.ai_ops_lakehouse.fct_ai_ops_health: Close
+[0m23:41:26.532685 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329ac108990>]}
+[0m23:41:26.535494 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '62c3a12b-9931-4ab9-a3a5-e17be5a2a634', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cd996450>]}
+[0m23:41:26.538514 [info ] [Thread-1 (]: 6 of 6 OK created sql table model public.fct_customer_value .................... [[32mSELECT 0[0m in 1.04s]
+[0m23:41:26.541859 [info ] [Thread-3 (]: 5 of 6 OK created sql table model public.fct_ai_ops_health ..................... [[32mSELECT 0[0m in 1.05s]
+[0m23:41:26.545240 [debug] [Thread-1 (]: Finished running node model.ai_ops_lakehouse.fct_customer_value
+[0m23:41:26.549073 [debug] [Thread-3 (]: Finished running node model.ai_ops_lakehouse.fct_ai_ops_health
+[0m23:41:26.561384 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:26.563539 [debug] [MainThread]: On master: BEGIN
+[0m23:41:26.565583 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m23:41:26.587299 [debug] [MainThread]: SQL status: BEGIN in 0.022 seconds
+[0m23:41:26.589846 [debug] [MainThread]: On master: COMMIT
+[0m23:41:26.592387 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:26.595197 [debug] [MainThread]: On master: COMMIT
+[0m23:41:26.598444 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m23:41:26.601278 [debug] [MainThread]: On master: Close
+[0m23:41:26.605458 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:41:26.608901 [debug] [MainThread]: Connection 'model.ai_ops_lakehouse.fct_customer_value' was properly closed.
+[0m23:41:26.613062 [debug] [MainThread]: Connection 'model.ai_ops_lakehouse.stg_customer_360' was properly closed.
+[0m23:41:26.615206 [debug] [MainThread]: Connection 'model.ai_ops_lakehouse.fct_ai_ops_health' was properly closed.
+[0m23:41:26.617146 [debug] [MainThread]: Connection 'model.ai_ops_lakehouse.fct_model_performance_ranked' was properly closed.
+[0m23:41:26.621303 [info ] [MainThread]: 
+[0m23:41:26.626806 [info ] [MainThread]: Finished running 3 table models, 3 view models in 0 hours 0 minutes and 3.06 seconds (3.06s).
+[0m23:41:26.634870 [debug] [MainThread]: Command end result
+[0m23:41:26.754202 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:41:26.770712 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:41:26.797329 [debug] [MainThread]: Wrote artifact RunExecutionResult to /usr/app/target/run_results.json
+[0m23:41:26.799388 [info ] [MainThread]: 
+[0m23:41:26.803024 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m23:41:26.805859 [info ] [MainThread]: 
+[0m23:41:26.809250 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+[0m23:41:26.824709 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 9.442607, "process_in_blocks": "94856", "process_kernel_time": 10.566382, "process_mem_max_rss": "134308", "process_out_blocks": "2248", "process_user_time": 11.330266}
+[0m23:41:26.828195 [debug] [MainThread]: Command `dbt run` succeeded at 23:41:26.827205 after 9.45 seconds
+[0m23:41:26.831686 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329aeca3ed0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329cfd114d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7329d0908850>]}
+[0m23:41:26.834463 [debug] [MainThread]: Flushing usage events
+[0m23:41:27.240187 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:41:52.112639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6533b03550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6533b01cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6533b665d0>]}
+
+
+============================== 23:41:52.201485 | 28bf7869-4350-48fe-9ac8-9d1b9bf4374a ==============================
+[0m23:41:52.201485 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:41:52.214995 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'introspect': 'True', 'static_parser': 'True', 'log_format': 'default', 'empty': 'None', 'profiles_dir': '.', 'target_path': 'None', 'quiet': 'False', 'write_json': 'True', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'log_path': '/usr/app/logs', 'log_cache_events': 'False', 'fail_fast': 'False', 'invocation_command': 'dbt test --profiles-dir .', 'partial_parse': 'True', 'printer_width': '80', 'no_print': 'None', 'version_check': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'warn_error': 'None'}
+[0m23:41:52.803561 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '28bf7869-4350-48fe-9ac8-9d1b9bf4374a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f65331869d0>]}
+[0m23:41:52.889242 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '28bf7869-4350-48fe-9ac8-9d1b9bf4374a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6536a76ad0>]}
+[0m23:41:52.892478 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m23:41:53.163345 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m23:41:53.828875 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:41:53.831213 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:41:53.833952 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:41:53.902925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '28bf7869-4350-48fe-9ac8-9d1b9bf4374a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f653256a490>]}
+[0m23:41:54.109266 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:41:54.125414 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:41:54.290394 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '28bf7869-4350-48fe-9ac8-9d1b9bf4374a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6531df6850>]}
+[0m23:41:54.294841 [info ] [MainThread]: Found 6 models, 3 data tests, 462 macros
+[0m23:41:54.299625 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '28bf7869-4350-48fe-9ac8-9d1b9bf4374a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f65330cc610>]}
+[0m23:41:54.316635 [info ] [MainThread]: 
+[0m23:41:54.320517 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:41:54.328003 [info ] [MainThread]: 
+[0m23:41:54.337748 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m23:41:54.374201 [debug] [ThreadPool]: Acquiring new postgres connection 'list_serving_public'
+[0m23:41:55.282454 [debug] [ThreadPool]: Using postgres connection "list_serving_public"
+[0m23:41:55.287056 [debug] [ThreadPool]: On list_serving_public: BEGIN
+[0m23:41:55.289570 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:41:55.578223 [debug] [ThreadPool]: SQL status: BEGIN in 0.289 seconds
+[0m23:41:55.580914 [debug] [ThreadPool]: Using postgres connection "list_serving_public"
+[0m23:41:55.582983 [debug] [ThreadPool]: On list_serving_public: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "connection_name": "list_serving_public"} */
+select
+      'serving' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'serving' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'serving' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m23:41:55.689456 [debug] [ThreadPool]: SQL status: SELECT 9 in 0.104 seconds
+[0m23:41:55.696735 [debug] [ThreadPool]: On list_serving_public: ROLLBACK
+[0m23:41:55.707208 [debug] [ThreadPool]: On list_serving_public: Close
+[0m23:41:55.737077 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:55.739760 [debug] [MainThread]: On master: BEGIN
+[0m23:41:55.742179 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:41:55.769287 [debug] [MainThread]: SQL status: BEGIN in 0.027 seconds
+[0m23:41:55.773337 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:55.776425 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m23:41:55.810323 [debug] [MainThread]: SQL status: SELECT 3 in 0.031 seconds
+[0m23:41:55.815451 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '28bf7869-4350-48fe-9ac8-9d1b9bf4374a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6533126850>]}
+[0m23:41:55.818579 [debug] [MainThread]: On master: ROLLBACK
+[0m23:41:55.820979 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:55.822853 [debug] [MainThread]: On master: BEGIN
+[0m23:41:55.825576 [debug] [MainThread]: SQL status: BEGIN in 0.001 seconds
+[0m23:41:55.827743 [debug] [MainThread]: On master: COMMIT
+[0m23:41:55.829847 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:55.831729 [debug] [MainThread]: On master: COMMIT
+[0m23:41:55.835571 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m23:41:55.838607 [debug] [MainThread]: On master: Close
+[0m23:41:55.871761 [debug] [Thread-1 (]: Began running node test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48
+[0m23:41:55.873314 [debug] [Thread-2 (]: Began running node test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9
+[0m23:41:55.875666 [debug] [Thread-3 (]: Began running node test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207
+[0m23:41:55.878921 [info ] [Thread-1 (]: 1 of 3 START test not_null_stg_ai_ops_daily_metric_date ........................ [RUN]
+[0m23:41:55.881309 [info ] [Thread-2 (]: 2 of 3 START test not_null_stg_customer_360_customer_id ........................ [RUN]
+[0m23:41:55.884085 [info ] [Thread-3 (]: 3 of 3 START test not_null_stg_model_performance_model_name .................... [RUN]
+[0m23:41:55.887411 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_serving_public, now test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48)
+[0m23:41:55.890479 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9'
+[0m23:41:55.893891 [debug] [Thread-3 (]: Acquiring new postgres connection 'test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207'
+[0m23:41:55.896141 [debug] [Thread-1 (]: Began compiling node test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48
+[0m23:41:55.898543 [debug] [Thread-2 (]: Began compiling node test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9
+[0m23:41:55.901246 [debug] [Thread-3 (]: Began compiling node test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207
+[0m23:41:55.946946 [debug] [Thread-1 (]: Writing injected SQL for node "test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48"
+[0m23:41:55.950693 [debug] [Thread-2 (]: Writing injected SQL for node "test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9"
+[0m23:41:55.967634 [debug] [Thread-3 (]: Writing injected SQL for node "test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207"
+[0m23:41:55.996646 [debug] [Thread-1 (]: Began executing node test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48
+[0m23:41:56.005908 [debug] [Thread-2 (]: Began executing node test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9
+[0m23:41:56.019845 [debug] [Thread-3 (]: Began executing node test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207
+[0m23:41:56.076854 [debug] [Thread-1 (]: Writing runtime sql for node "test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48"
+[0m23:41:56.129771 [debug] [Thread-2 (]: Writing runtime sql for node "test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9"
+[0m23:41:56.130378 [debug] [Thread-3 (]: Writing runtime sql for node "test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207"
+[0m23:41:56.154530 [debug] [Thread-3 (]: Using postgres connection "test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207"
+[0m23:41:56.157097 [debug] [Thread-3 (]: On test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207: BEGIN
+[0m23:41:56.159497 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m23:41:56.165559 [debug] [Thread-1 (]: Using postgres connection "test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48"
+[0m23:41:56.167919 [debug] [Thread-1 (]: On test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48: BEGIN
+[0m23:41:56.170613 [debug] [Thread-2 (]: Using postgres connection "test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9"
+[0m23:41:56.171613 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:41:56.174422 [debug] [Thread-2 (]: On test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9: BEGIN
+[0m23:41:56.179981 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m23:41:56.232772 [debug] [Thread-1 (]: SQL status: BEGIN in 0.061 seconds
+[0m23:41:56.233575 [debug] [Thread-3 (]: SQL status: BEGIN in 0.074 seconds
+[0m23:41:56.239721 [debug] [Thread-1 (]: Using postgres connection "test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48"
+[0m23:41:56.241687 [debug] [Thread-3 (]: Using postgres connection "test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207"
+[0m23:41:56.243853 [debug] [Thread-1 (]: On test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select metric_date
+from "serving"."public"."stg_ai_ops_daily"
+where metric_date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:41:56.246124 [debug] [Thread-3 (]: On test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select model_name
+from "serving"."public"."stg_model_performance"
+where model_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:41:56.248052 [debug] [Thread-2 (]: SQL status: BEGIN in 0.068 seconds
+[0m23:41:56.251776 [debug] [Thread-2 (]: Using postgres connection "test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9"
+[0m23:41:56.254893 [debug] [Thread-2 (]: On test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ai_ops_lakehouse", "target_name": "dev", "node_id": "test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from "serving"."public"."stg_customer_360"
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m23:41:56.266167 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.016 seconds
+[0m23:41:56.267130 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.018 seconds
+[0m23:41:56.267840 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.011 seconds
+[0m23:41:56.277024 [debug] [Thread-3 (]: On test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207: ROLLBACK
+[0m23:41:56.280409 [debug] [Thread-1 (]: On test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48: ROLLBACK
+[0m23:41:56.283710 [debug] [Thread-2 (]: On test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9: ROLLBACK
+[0m23:41:56.286132 [debug] [Thread-3 (]: On test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207: Close
+[0m23:41:56.288143 [debug] [Thread-1 (]: On test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48: Close
+[0m23:41:56.290336 [debug] [Thread-2 (]: On test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9: Close
+[0m23:41:56.292908 [info ] [Thread-3 (]: 3 of 3 PASS not_null_stg_model_performance_model_name .......................... [[32mPASS[0m in 0.40s]
+[0m23:41:56.295299 [info ] [Thread-1 (]: 1 of 3 PASS not_null_stg_ai_ops_daily_metric_date .............................. [[32mPASS[0m in 0.41s]
+[0m23:41:56.297949 [info ] [Thread-2 (]: 2 of 3 PASS not_null_stg_customer_360_customer_id .............................. [[32mPASS[0m in 0.41s]
+[0m23:41:56.301418 [debug] [Thread-3 (]: Finished running node test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207
+[0m23:41:56.304309 [debug] [Thread-1 (]: Finished running node test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48
+[0m23:41:56.307783 [debug] [Thread-2 (]: Finished running node test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9
+[0m23:41:56.320228 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:56.322337 [debug] [MainThread]: On master: BEGIN
+[0m23:41:56.325636 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m23:41:56.353566 [debug] [MainThread]: SQL status: BEGIN in 0.028 seconds
+[0m23:41:56.355753 [debug] [MainThread]: On master: COMMIT
+[0m23:41:56.357857 [debug] [MainThread]: Using postgres connection "master"
+[0m23:41:56.360163 [debug] [MainThread]: On master: COMMIT
+[0m23:41:56.363126 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m23:41:56.365317 [debug] [MainThread]: On master: Close
+[0m23:41:56.369669 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:41:56.372188 [debug] [MainThread]: Connection 'test.ai_ops_lakehouse.not_null_stg_ai_ops_daily_metric_date.3b21cd3e48' was properly closed.
+[0m23:41:56.374238 [debug] [MainThread]: Connection 'test.ai_ops_lakehouse.not_null_stg_customer_360_customer_id.b8cb46e1e9' was properly closed.
+[0m23:41:56.377265 [debug] [MainThread]: Connection 'test.ai_ops_lakehouse.not_null_stg_model_performance_model_name.6c16ed5207' was properly closed.
+[0m23:41:56.379709 [info ] [MainThread]: 
+[0m23:41:56.382260 [info ] [MainThread]: Finished running 3 data tests in 0 hours 0 minutes and 2.04 seconds (2.04s).
+[0m23:41:56.386479 [debug] [MainThread]: Command end result
+[0m23:41:56.488933 [debug] [MainThread]: Wrote artifact WritableManifest to /usr/app/target/manifest.json
+[0m23:41:56.508978 [debug] [MainThread]: Wrote artifact SemanticManifest to /usr/app/target/semantic_manifest.json
+[0m23:41:56.536344 [debug] [MainThread]: Wrote artifact RunExecutionResult to /usr/app/target/run_results.json
+[0m23:41:56.539502 [info ] [MainThread]: 
+[0m23:41:56.542694 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m23:41:56.546455 [info ] [MainThread]: 
+[0m23:41:56.549293 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m23:41:56.557886 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 4.9286046, "process_in_blocks": "3016", "process_kernel_time": 10.281235, "process_mem_max_rss": "129388", "process_out_blocks": "2248", "process_user_time": 8.423129}
+[0m23:41:56.561321 [debug] [MainThread]: Command `dbt test` succeeded at 23:41:56.561072 after 4.93 seconds
+[0m23:41:56.566729 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6533b03290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f65386195d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6533e8c490>]}
+[0m23:41:56.569003 [debug] [MainThread]: Flushing usage events
+[0m23:41:57.240904 [debug] [MainThread]: An error was encountered while trying to flush usage events

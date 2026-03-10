@@ -1,0 +1,4 @@
+name: raw_batch_checkpoint
+config_version: 1.0
+class_name: Checkpoint
+validations: []

@@ -1,0 +1,9 @@
+ticket_id,customer_id,created_ts,issue_type,priority,status,resolution_minutes
+4001,1001,2026-03-03 14:05:00,Latency Spike,High,Resolved,52
+4002,1002,2026-03-03 16:40:00,Token Billing,Medium,Resolved,28
+4003,1003,2026-03-04 11:10:00,Model Drift Review,Low,Open,0
+4004,1004,2026-03-04 18:30:00,Workflow Failure,Critical,Resolved,71
+4005,1005,2026-03-05 12:55:00,Access Provisioning,Medium,Resolved,19
+4006,1006,2026-03-05 20:15:00,API Timeout,High,In Progress,84
+4007,1007,2026-03-06 10:20:00,Hallucination Alert,Medium,Resolved,36
+4008,1008,2026-03-06 18:02:00,Dashboard Mismatch,Low,Open,0

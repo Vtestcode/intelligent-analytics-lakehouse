@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_price,active_flag
+2001,Copilot Workspace,Platform,249.00,Y
+2002,Prompt Safety Monitor,Governance,129.00,Y
+2003,Latency Insight,Observability,179.00,Y
+2004,Token Cost Watch,Observability,39.00,Y
+2005,Agent Workflow Studio,Platform,749.00,Y
+2006,Conversation Quality Review,Analytics,219.00,Y
+2007,Incident Triage Assistant,Automation,499.00,Y
+2008,Usage Forecast API,Analytics,159.00,Y

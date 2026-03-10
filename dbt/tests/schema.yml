@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: stg_customer_360
+    columns:
+      - name: customer_id
+        tests: [not_null]
+  - name: stg_ai_ops_daily
+    columns:
+      - name: metric_date
+        tests: [not_null]
+  - name: stg_model_performance
+    columns:
+      - name: model_name
+        tests: [not_null]

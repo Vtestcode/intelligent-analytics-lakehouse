@@ -1,0 +1,1 @@
+{"expectation_suite_name":"raw_orders_suite","expectations":[{"expectation_type":"expect_column_values_to_not_be_null","kwargs":{"column":"order_id"}},{"expectation_type":"expect_column_values_to_be_unique","kwargs":{"column":"order_id"}}]}

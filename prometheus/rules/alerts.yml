@@ -1,0 +1,11 @@
+groups:
+  - name: lakehouse_rules
+    rules:
+      - alert: NodeExporterDown
+        expr: up{job="node-exporter"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: Node exporter is down
+          description: Prometheus cannot scrape node exporter.

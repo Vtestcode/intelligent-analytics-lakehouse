@@ -1,0 +1,12 @@
+name: 'ai_ops_lakehouse'
+version: '1.0.0'
+config-version: 2
+profile: 'ai_ops_lakehouse'
+model-paths: ['models']
+test-paths: ['tests']
+models:
+  ai_ops_lakehouse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

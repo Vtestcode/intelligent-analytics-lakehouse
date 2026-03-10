@@ -1,0 +1,9 @@
+customer_id,first_name,last_name,email,city,state,signup_date,segment
+1001,Maya,Reed,maya.reed@northstarhealth.ai,Austin,TX,2025-05-14,Enterprise
+1002,Jonah,Kim,jonah.kim@fingrid.io,Chicago,IL,2025-06-02,SMB
+1003,Elena,Torres,elena.torres@retailpulse.co,Phoenix,AZ,2025-06-19,MidMarket
+1004,Ravi,Shah,ravi.shah@vectorlogistics.com,Atlanta,GA,2025-07-08,Enterprise
+1005,Nina,Brooks,nina.brooks@brightlane.edu,Denver,CO,2025-07-23,SMB
+1006,Caleb,Nguyen,caleb.nguyen@harborinsure.com,Boston,MA,2025-08-11,Enterprise
+1007,Lila,Patel,lila.patel@atlascommerce.ai,Seattle,WA,2025-09-05,MidMarket
+1008,Owen,Foster,owen.foster@signalworks.dev,Minneapolis,MN,2025-09-27,Startup
